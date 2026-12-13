@@ -6,7 +6,7 @@
 
 Pune, India
 
-[GitHub](https://github.com/Tejas-040303) · [LinkedIn](https://linkedin.com/in/tejas-pawar) · [Email](mailto:tej.pawar04@gmail.com)
+[GitHub](https://github.com/Tejas-040303) · [LinkedIn](https://www.linkedin.com/in/tejas-sunil-pawar) · [Email](mailto:tej.pawar04@gmail.com)
 
 </div>
 
@@ -51,4 +51,4 @@ I work in Identity & Access Management, with a professional focus on SailPoint I
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/tejas-pawar) · [Email](mailto:tej.pawar04@gmail.com) · [Portfolio](https://portfolio-tejas-projects-98fc7e33.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/tejas-sunil-pawar) · [Email](mailto:tej.pawar04@gmail.com) · [Portfolio](https://portfolio-tejas-projects-98fc7e33.vercel.app)
