@@ -36,7 +36,6 @@ I work in Identity & Access Management, with a professional focus on SailPoint I
 ## Featured Projects
 
 - [iris-ai-assistant](https://github.com/Tejas-040303/iris-ai-assistant)
-- [trading-analysis](https://github.com/Tejas-040303/trading-analysis)
 - [ChefConnect-BE](https://github.com/Tejas-040303/ChefConnect-BE)
 - [Portfolio](https://github.com/Tejas-040303/Portfolio)
 
